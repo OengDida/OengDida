@@ -80,14 +80,12 @@ I'm passionate about technology, software development, and building applications
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/OengDida)
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/oeng-dida-2539b7436/)
 
 <br/>
 
-### "Every expert was once a beginner."
+### Email: oengdida@gmail.com
 
-**Thanks for visiting my profile! ⭐**
+**Tel: +855 975131390**
 
 </div>
