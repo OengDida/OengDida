@@ -30,14 +30,14 @@ I'm passionate about technology, software development, and building applications
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 
-### 🧭 SmartRoute AI
+### SmartRoute AI
 
 [Live Demo](https://smartroute-dev.vercel.app) · [Source Code](https://github.com/OengDida/SmartRoute-AI)
 
-### 🌱 Strawping
+### Strawping Store
 
 [Live Demo](https://strawping.vercel.app) · [Source Code](https://github.com/OengDida/Strawping)
 
