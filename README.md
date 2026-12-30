@@ -63,9 +63,6 @@ I'm passionate about technology, software development, and building applications
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=OengDida&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OengDida&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
